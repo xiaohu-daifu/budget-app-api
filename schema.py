@@ -12,9 +12,3 @@ class TransferEntry(TransactionBase):
     transfer_from: str= Field(max_length=50)
     transfer_to: str= Field(max_length=50)
 
-# class TransactResponse(TransactCreate):
-#     success: bool
-
-# class LedgerResponse(LedgerBase):
-#     balance: float = Field(gte = 0.0)
-#     ledger: list
